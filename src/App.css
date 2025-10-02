@@ -1,0 +1,45 @@
+/* Navbar base */
+.navbar {
+  @apply bg-gradient-to-r from-blue-500 to-pink-500 shadow-lg sticky top-0 z-50;
+}
+
+/* Brand / Logo */
+.logo {
+  @apply text-2xl font-bold text-white tracking-wide hover:text-yellow-300 transition;
+}
+
+/* Desktop Links */
+.nav-link {
+  @apply text-white hover:text-yellow-300 transition font-medium;
+}
+
+/* Mobile Menu */
+.mobile-menu {
+  @apply bg-blue-600 rounded-b-lg shadow-md;
+}
+
+.mobile-link {
+  @apply block text-white hover:text-yellow-300 transition font-medium;
+}
+
+/* Page Container */
+.page {
+  @apply p-6 text-center min-h-screen flex items-center justify-center bg-gradient-to-b from-gray-100 to-gray-300;
+}
+
+.page h1 {
+  @apply text-4xl font-bold text-gray-800;
+}
+
+.page p {
+  @apply text-lg text-gray-600 mt-2;
+}
+/* /* body {
+  display: 0;
+  justify-content: center;
+  align-items: center;
+} */
+/* body{
+  margin: 0;
+  border: 0;
+}  */
